@@ -1,0 +1,16 @@
+{
+  "project_name": "sample",
+  "sprinkler_nozzles_count": 5.0,
+  "pipe_lengths_m": {
+    "overall": 100.0,
+    "by_diameter": {
+      "dn25": 100.0
+    }
+  },
+  "elbows_count": 0.0,
+  "tees_count": 0.0,
+  "end_caps_count": 0.0,
+  "cable_length_m": 0.0,
+  "valve_boxes": [],
+  "drip_hose_length_m": 0.0
+}

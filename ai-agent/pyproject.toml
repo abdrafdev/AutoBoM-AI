@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autobom-ai-agent"
+version = "0.1.0"
+description = "AutoBoM AI agent that interprets DXF extraction and produces a BoM."
+readme = "README.md"
+authors = [{name = "AutoBoM"}]
+requires-python = ">=3.9"
+dependencies = [
+  "pydantic>=2.5.0",
+  "python-dotenv>=1.0.1"
+]
+
+[project.optional-dependencies]
+llm = [
+  "openai>=1.30.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+packages = ["ai_agent"]
+
+[project.scripts]
+autobom-agent = "ai_agent.cli:main"

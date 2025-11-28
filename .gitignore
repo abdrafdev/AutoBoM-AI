@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Packages
+*.egg-info/
+.dist-info/
+
+# Build artifacts
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+*.dist-info/
+*.log
+
+# Envs
+.venv/
+.env
+ai-agent/.env
+
+# Build
+build/
+dist/
+*.whl
+*.egg
+
+# IDE
+.vscode/
+.idea/

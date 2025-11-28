@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/autobom/bom.schema.json",
+  "title": "AutoBoM Bill of Materials",
+  "type": "object",
+  "required": ["metadata", "items", "pipes", "drip_zones"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "generated_at": {"type": "string"},
+        "source": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["category", "name", "count", "unit"],
+        "properties": {
+          "category": {"type": "string"},
+          "name": {"type": "string"},
+          "count": {"type": "number"},
+          "unit": {"type": "string"},
+          "source": {"type": "object"}
+        }
+      }
+    },
+    "pipes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["layer", "length_m"],
+        "properties": {
+          "layer": {"type": "string"},
+          "length_m": {"type": "number"}
+        }
+      }
+    },
+    "drip_zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["layer"],
+        "properties": {
+          "layer": {"type": "string"},
+          "area_m2": {"type": ["number", "null"]},
+          "perimeter_m": {"type": ["number", "null"]}
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

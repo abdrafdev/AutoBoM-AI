@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "generated_at": "2025-11-26T23:05:37.671291+00:00",
+    "source": "heuristic"
+  },
+  "items": [
+    {
+      "category": "sprinkler_head",
+      "name": "Sprinkler Head",
+      "count": 5.0,
+      "unit": "qty",
+      "source": {
+        "block_name": "SPRINKLER_HEAD",
+        "layers": [
+          "0"
+        ]
+      }
+    },
+    {
+      "category": "pipe",
+      "name": "Pipe DN25",
+      "count": 100.0,
+      "unit": "m",
+      "source": {
+        "layer": "PIPE_DN25"
+      }
+    }
+  ],
+  "pipes": [
+    {
+      "layer": "PIPE_DN25",
+      "length_m": 100.0
+    }
+  ],
+  "drip_zones": [
+    {
+      "layer": "DRIP_ZONE",
+      "area_m2": null,
+      "perimeter_m": null
+    }
+  ]
+}
